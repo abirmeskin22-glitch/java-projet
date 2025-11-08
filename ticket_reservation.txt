@@ -1,0 +1,6 @@
+========= Ticket de Réservation =========
+Détails de la réservation :
+null
+-----------------------------------------
+Paiement effectué avec la carte : 1459863
+Merci pour votre réservation !
